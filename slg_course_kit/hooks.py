@@ -1,0 +1,6 @@
+app_name = "slg_course_kit"
+app_title = "SLG Course Kit"
+app_publisher = "Sahel Learning Group"
+app_description = "Course notes for the Sahel Learning Group portal"
+app_email = "it@sahellearning.mvpstorm.com"
+app_license = "mit"
