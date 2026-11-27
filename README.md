@@ -6,3 +6,5 @@ text in `slg_course_kit/course_notes.py`.
 #### License
 
 MIT
+
+Try a change on the development bench before you deploy it.
